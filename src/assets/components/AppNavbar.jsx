@@ -4,8 +4,9 @@ export default function AppNavbar({ token, setToken }) {
   const navigate = useNavigate();
 
   const handleLogout = () => {
-    setToken("");       
-    navigate("/");       
+    setToken("");
+    localStorage.removeItem("token"); 
+    navigate("/"); 
   };
 
   return (

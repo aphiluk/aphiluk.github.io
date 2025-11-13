@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import "./products.css";
 
-// Mock data 8 สินค้า
+
 const mockProducts = [
   { id: 1, title: "Wireless Headphones", price: 59.99 },
   { id: 2, title: "Smart Watch", price: 129.99 },

@@ -2,7 +2,7 @@ export default function Home() {
   return (
     <div className="bg01" style={{ textAlign: "center" }}>
       <img
-        src="/multipage/animation/human.jpg"
+        src="/csi205/animation/human.jpg"
         alt="student"
         style={{
           borderRadius: "50%",
